@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.env.local
+KMS/
+*.egg-info/
+
+# Secrets
+.env
+.env.local
+*.env
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Test artifacts
+kikko_batch_test_id.json
+kikko_test_case_ids.json
