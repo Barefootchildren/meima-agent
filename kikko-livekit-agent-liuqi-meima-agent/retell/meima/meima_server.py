@@ -2214,7 +2214,12 @@ def _calc_poke_addon_price(choices_text: str) -> float:
 
 def _is_poke_bowl(item_code: str) -> bool:
     return False
-
+POKE_BASE = {}
+POKE_PROTEIN = {}
+POKE_MIXIN = {}
+POKE_SAUCE = {}
+POKE_TOPPING = {}
+POKE_CRUNCH = {}
 
 # Known poke protein names (lower-case) for scoop counting.
 _POKE_PROTEIN_NAMES: frozenset[str] = frozenset(POKE_PROTEIN.keys())
