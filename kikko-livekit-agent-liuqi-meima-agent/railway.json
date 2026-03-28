@@ -1,6 +1,6 @@
 {
   "build": {
-    "builder": "DOCKER",
+    "builder": "DOCKERFILE",
     "dockerfilePath": "retell/meima/Dockerfile.meima"
   },
   "deploy": {
